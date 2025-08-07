@@ -1,5 +1,5 @@
 const urlBase = `https://api.openweathermap.org/data/2.5/weather`
-const API_KEY = '9ec949e01c7d8ed2b97ae49ffa4f034a'
+const API_KEY = 'API-KEY'
 const diffKelvin = 273.15
 
 document.getElementById('searchButton').addEventListener('click', () => {
